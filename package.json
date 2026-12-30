@@ -1,0 +1,10 @@
+{
+  "name": "bai-tap-buoi-7",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "luyen": "node tuLuyen.js"
+  }
+}
